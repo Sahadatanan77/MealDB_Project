@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meal Finder | TheMealDB</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar">
+      <a class="logo" href="#">Meal<span>Finder</span></a>
+      <span class="api-label">Powered by TheMealDB</span>
+    </nav>
+    <div class="hero-content">
+      <p class="eyebrow">FIND YOUR NEXT FAVOURITE</p>
+      <h1>Discover delicious meals.</h1>
+      <p class="subtitle">Search for a meal and explore recipes from around the world.</p>
+      <form id="search-form" class="search-form">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Search meals (e.g. chicken, pasta, pizza)"
+          aria-label="Search meals"
+          required
+        >
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="results-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">MEAL COLLECTION</p>
+          <h2 id="results-title">Popular meals</h2>
+        </div>
+        <span id="result-count" class="result-count">Up to 5 results</span>
+      </div>
+
+      <p id="status-message" class="status-message" role="status">Loading meals...</p>
+      <div id="meal-container" class="meal-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Meal Finder — Recipe data and images provided by
+      <a href="https://www.themealdb.com/" target="_blank" rel="noopener noreferrer">TheMealDB</a>.
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
